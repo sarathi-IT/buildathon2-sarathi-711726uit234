@@ -1,19 +1,20 @@
-# 🎮 Game Name
+# 🎮 Flappy Bird
 
-> **One sentence:** what's the goal of the game?
+> Fly through the gaps between pipes without hitting an obstacle or the ground.
 
 **Tool:** Pygame · **Made by:** Your Name (Register No.) · **Event:** Buildathon 2
 
 ## 🕹️ How to play
 | Key | Action |
 |---|---|
-| ← → ↑ ↓ | Move |
-| SPACE | Start / restart |
+| SPACE / ↑ | Flap |
+| Left mouse click | Flap |
 
 ## ✨ Features
-- Feature 1
-- Feature 2
-- Feature 3
+- Infinite, randomly generated pipe obstacles
+- Score counter
+- Mouse and keyboard controls
+- Start and game-over screens
 
 ## ▶️ How to run
 ```powershell
